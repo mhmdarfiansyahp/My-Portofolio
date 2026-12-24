@@ -36,7 +36,7 @@ const contacts = [
     ctaText: "Chat on WhatsApp",
     icon: FaWhatsapp,
     color: "text-emerald-600 dark:text-emerald-400",
-    link: "https://wa.me/6287880614046",
+    link: "https://wa.me/6285287476348",
   },
 ];
 

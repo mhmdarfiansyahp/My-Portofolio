@@ -1,5 +1,6 @@
 import { Outfit, Ovo } from "next/font/google";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 
 // const outfit = Outfit({
 //   subsets: ["latin"],
@@ -26,6 +27,7 @@ export default function RootLayout({ children }) {
         className={`antialiased leading-8 overflow-x-hidden bg-white text-black dark:bg-darkTheme dark:text-white transition-colors duration-300`}
       >
         {children}
+        <Analytics />
       </body>
     </html>
   );
